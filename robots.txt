@@ -1,5 +1,7 @@
 User-agent: *
 Allow: /
 Disallow: /langas/u/
+Disallow: /sudoku/u/
+Disallow: /sudoku/c/
 
 Sitemap: https://vilnius-riga.app/sitemap.xml

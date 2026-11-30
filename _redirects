@@ -1,11 +1,17 @@
-# Langas invite links: /langas/u/123 shows the invite page (the URL stays the same)
-/langas/u/*             /langas/u.html          200
-# Langas contact moved to the shared contact page
-/langas/contact         /contact/               301
-/langas/contact/        /contact/               301
-# Old Langas privacy link
-/langas-privacy.html    /langas/privacy/        301
-# Sudoku Town Beat me links: /sudoku-town/c/CODE shows the challenge page (the URL stays the same)
-/sudoku-town/c/*        /sudoku-town/c/index.html  200
-# Sudoku Town invite links: /sudoku-town/u/<id>
-/sudoku-town/u/*        /sudoku-town/u/index.html  200
+# Sudoku Town: challenge links /sudoku/c/CODE and invite links /sudoku/u/<id> (the URL stays the same)
+/sudoku/c/*                    /sudoku/challenge.html     200
+/sudoku/u/*                    /sudoku/invite.html        200
+# Old Sudoku Town links already shared by the app still work
+/sudoku-town/c/*               /sudoku/challenge.html     200
+/sudoku-town/u/*               /sudoku/invite.html        200
+# Old Sudoku Town pages (Play Console links)
+/sudoku-town                   /sudoku/                   301
+/sudoku-town/privacy           /sudoku/privacy            301
+/sudoku-town/terms             /sudoku/terms              301
+/sudoku-town/delete-account    /sudoku/delete-account     301
+
+# Langas: invite links /langas/u/123 (the URL stays the same)
+/langas/u/*                    /langas/invite.html        200
+# Old Langas pages
+/langas/contact                /contact                   301
+/langas-privacy.html           /langas/privacy            301
