@@ -57,8 +57,7 @@ main { flex: 1; }
 .tile > img { width: 56px; height: 56px; border: 3px solid #000; border-radius: 15px; }
 .tile h2 { font-family: "Baloo", sans-serif; font-weight: 800; font-size: 17px; line-height: 1.1; margin-top: 2px; }
 .tile small { font-size: 10px; font-weight: 800; letter-spacing: 1px; }
-.perks { list-style: none; margin: 2px 0 4px; padding: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 4px; }
-.perks li { font-size: 10px; font-weight: 700; line-height: 1; padding: 4px 7px; border: 2px solid #000; border-radius: 999px; background: #F5D042; }
+.perks { font-size: 12px; font-style: italic; line-height: 1.35; color: var(--muted); margin: 0 0 4px; }
 .stores { display: flex; gap: 5px; align-self: stretch; margin-top: 3px; position: relative; z-index: 1; }
 .store {
   flex: 1; display: flex; align-items: center; justify-content: center; height: 32px;

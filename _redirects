@@ -13,5 +13,6 @@
 # Langas: invite links /langas/u/123 (the URL stays the same)
 /langas/u/*                    /langas/invite.html        200
 # Old Langas pages
+/langas/latvian                /langas/                   301
 /langas/contact                /contact                   301
 /langas-privacy.html           /langas/privacy            301
