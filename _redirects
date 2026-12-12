@@ -20,3 +20,4 @@
 # Sirenhead Doku: old SpaceDoku pages (Play Console links)
 /spacedoku                     /sirenheaddoku/            301
 /spacedoku/*                   /sirenheaddoku/:splat      301
+/sirenheaddoku/c/*             /sirenheaddoku/challenge.html   200
