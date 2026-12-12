@@ -20,5 +20,17 @@
         "C7:92:0F:22:07:92:06:FE:EE:37:AE:81:60:F3:25:3E:95:2B:40:61:4D:97:EC:9A:BE:23:D5:58:C3:02:2A:9E"
       ]
     }
+  },
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.spacedoku.app",
+      "sha256_cert_fingerprints": [
+        "41:F8:5E:3D:B5:31:82:25:58:08:DB:63:E1:D1:08:D5:6B:16:59:4C:AB:84:B9:85:AC:79:0D:8F:90:45:F2:A0",
+        "94:E4:DD:0B:A8:3E:C3:CC:83:85:81:5B:32:F1:0E:0C:D6:79:CC:A2:F2:6A:9E:7A:76:BB:52:B9:28:0E:C9:94",
+        "C5:1B:F4:A0:B6:11:31:7A:7E:D1:10:9B:D1:31:66:7B:64:A3:5A:18:E8:FD:35:B9:FA:B6:6B:75:8B:51:4E:D4"
+      ]
+    }
   }
 ]
